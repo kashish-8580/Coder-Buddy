@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimpleTodo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>SimpleTodo</h1>
+    </header>
+    <section class="input-section">
+        <input id="new-task-input" type="text" placeholder="What needs to be done?" />
+        <button id="add-task-btn">Add</button>
+    </section>
+    <ul id="task-list"></ul>
+    <div class="filters">
+        <button data-filter="all" class="filter-btn active">All</button>
+        <button data-filter="active" class="filter-btn">Active</button>
+        <button data-filter="completed" class="filter-btn">Completed</button>
+    </div>
+    <footer>
+        <span id="items-left"></span>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
